@@ -4,7 +4,7 @@
 
 I turn repetitive business processes into automations that are easier to run, troubleshoot, and maintain.
 
-I have 11 years of experience in technology, including business operations, enterprise automation, and production troubleshooting. My work spans UiPath workflows, VBA tools, API integrations, and the day-to-day work of keeping automations reliable.
+I have 11 years of experience in tech, including business operations, enterprise automation, and production troubleshooting. My work spans UiPath workflows, VBA tools, API integrations, and the day-to-day work of keeping automations reliable.
 
 I'm now extending that experience into Agentic AI, with a focus on useful workflows, measurable results, and clear boundaries for automated decisions.
 
