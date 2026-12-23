@@ -56,6 +56,14 @@ These three repositories are the design record: architecture notes, event schema
 
 `Workato` `LLM inference` `Salesforce` `Slack` `Confluence`
 
+## Also building
+
+- **[Sales Ops AI Agent](https://github.com/Bprafull/Sales_Ops_AI_Agent)**: an LLM agent for a B2B sales team, wrapped in the machinery that makes it safe to run. Versioned prompts and configs stamped on every run, input/tool/output guardrails in plain Python, a 13-task scenario suite plus a 16-pair golden set, human approval that `send_email` cannot bypass, one JSON trace per run and a monitoring dashboard. 15 tests. It is not deployed, and the README says so under Known limitations.
+- **[AI Architect Agent](https://github.com/Bprafull/ai-architect-agent)**: takes a plain-English requirement to a sized agent architecture. Every traffic, token, prompt-cache, latency and monthly TCO figure is computed deterministically in Python before any LLM call, then a stack builder applies compatibility guardrails and exports an executive blueprint and a runnable starter repo from Jinja templates. 47 tests.
+- **[Mini research multi-agent](https://github.com/Bprafull/Ai_mini_research_multi-agent)**: a four-step LangChain pipeline (search, read, write, critic) built to practise LCEL handoffs across a CLI and a Streamlit UI. A learning piece, and labelled as one.
+
+Across the repositories above, 103 tests pass from a clean clone with no API key and no network access.
+
 ## Before this
 
 - **CAI Info India, Software Engineer (Intelligent Automation).** Built an invoice processing system for a US trailer manufacturer running ~16,000 invoices a month across four unattended robots, cutting processing time by 70%. Delivered end to end with the client's CIO and engineering team, and found a duplication bug that could have paid vendors twice at that volume.
