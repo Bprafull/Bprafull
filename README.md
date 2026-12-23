@@ -56,7 +56,7 @@ These three repositories are the design record: architecture notes, event schema
 
 `Workato` `LLM inference` `Salesforce` `Slack` `Confluence`
 
-## Also building
+## Also built prototypes
 
 - **[Sales Ops AI Agent](https://github.com/Bprafull/Sales_Ops_AI_Agent)**: an LLM agent for a B2B sales team, wrapped in the machinery that makes it safe to run. Versioned prompts and configs stamped on every run, input/tool/output guardrails in plain Python, a 13-task scenario suite plus a 16-pair golden set, human approval that `send_email` cannot bypass, one JSON trace per run and a monitoring dashboard. 15 tests. It is not deployed, and the README says so under Known limitations.
 - **[AI Architect Agent](https://github.com/Bprafull/ai-architect-agent)**: takes a plain-English requirement to a sized agent architecture. Every traffic, token, prompt-cache, latency and monthly TCO figure is computed deterministically in Python before any LLM call, then a stack builder applies compatibility guardrails and exports an executive blueprint and a runnable starter repo from Jinja templates. 47 tests.
