@@ -35,10 +35,3 @@ A Workato project exploring IT support automation through knowledge retrieval, r
 | Integration & data | REST APIs, JSON, Dataverse Web API, Excel, CSV |
 | Current learning | Python engineering, AI agents, RAG, evaluation, and observability |
 
-## What I'm working towards
-
-Bringing the discipline of enterprise automation into AI workflows: explicit permissions, useful tests, traceable outcomes, and reliable recovery when something fails.
-
-I'm interested in collaborating on enterprise automation, integrations, and practical applied AI projects.
-
-[Tableau](https://public.tableau.com/app/profile/prafull.bhivgade/vizzes) · [HackerRank](https://www.hackerrank.com/profile/prafullpandurang)
